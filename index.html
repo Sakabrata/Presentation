@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Career Compass - Presentasi Ujian Praktikum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-gradient-orb orb-1"></div>
+    <div class="bg-gradient-orb orb-2"></div>
+    <div class="bg-gradient-orb orb-3"></div>
+    <div class="bg-gradient-orb orb-4"></div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="nav-dots" id="navDots"></div>
+
+    <div class="slide-container" id="slide1">
+      <div class="title-layout">
+        <p class="subtitle">
+          Ujian Praktikum Inovasi Teknologi dan Kewirausahaan
+        </p>
+        <h1>CAREER COMPASS</h1>
+        <p
+          style="
+            font-size: 26px;
+            color: var(--text-muted);
+            margin-top: 20px;
+            font-weight: 300;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+          "
+        >
+          Platform Asesmen Kepribadian dan Karir Berbasis Web
+        </p>
+        <hr
+          style="
+            border: 0;
+            height: 1px;
+            background: linear-gradient(
+              90deg,
+              transparent,
+              var(--accent-blue),
+              transparent
+            );
+            margin: 40px auto;
+            width: 40%;
+            opacity: 0.5;
+          "
+        />
+        <div class="author-list">
+          <div class="author-item">
+            <p>Fauzan Alfaridz</p>
+            <span>241106041327</span>
+          </div>
+          <div class="author-item">
+            <p>Rayhan Prawira C.</p>
+            <span>241106041306</span>
+          </div>
+          <div class="author-item">
+            <p>Sidik Maulana S.B.</p>
+            <span>241106041308</span>
+          </div>
+        </div>
+        <p
+          style="
+            margin-top: 50px;
+            font-size: 14px;
+            opacity: 0.5;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+          "
+        >
+          Teknik Informatika • Universitas Ibn Khaldun Bogor
+        </p>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide2">
+      <h2 class="slide-title">Latar Belakang & Masalah</h2>
+      <div class="content-area">
+        <div class="two-column text-only">
+          <div>
+            <p>
+              Orang yang masih bingung dengan dirinya sendiri, serta lulusan
+              SMA/SMK yang ingin melanjutkan ke dunia kampus atau kerja.
+            </p>
+            <ul>
+              <li>
+                <strong>Kebingungan Arah:</strong> Banyak individu kesulitan
+                mengidentifikasi karir yang sesuai dengan karakter alami mereka.
+              </li>
+              <li>
+                <strong>Akses Terbatas:</strong> Tes psikologi profesional mahal
+                dan prosesnya kaku.
+              </li>
+              <li>
+                <strong>Isu Retensi:</strong> Generasi Z kurang tertarik pada
+                platform edukasi dengan antarmuka kuno (outdated).
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="summary-box">
+          <span class="label">Inti Masalah</span>
+          <p>
+            Dibutuhkan solusi asesmen karir yang aksesibel, akurat, dan memiliki
+            pendekatan visual modern.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide3">
+      <h2 class="slide-title">Tujuan Pengembangan</h2>
+      <div class="content-area">
+        <div class="tiled-content">
+          <div class="tile" style="border-top-color: var(--accent-blue)">
+            <div
+              class="icon"
+              style="
+                color: var(--accent-blue);
+                background: rgba(56, 189, 248, 0.1);
+              "
+            >
+              <i class="fa-solid fa-compass"></i>
+            </div>
+            <h3>Asesmen Mandiri</h3>
+            <p>
+              Menyediakan alat bantu refleksi diri yang gratis dan instan untuk
+              memetakan potensi karir pengguna.
+            </p>
+          </div>
+          <div class="tile" style="border-top-color: var(--accent-purple)">
+            <div
+              class="icon"
+              style="
+                color: var(--accent-purple);
+                background: rgba(192, 132, 252, 0.1);
+              "
+            >
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3>Inovasi Teknologi</h3>
+            <p>
+              Penerapan teknologi web modern dengan fokus pada performa
+              client-side yang cepat.
+            </p>
+          </div>
+          <div class="tile" style="border-top-color: var(--accent-cyan)">
+            <div
+              class="icon"
+              style="
+                color: var(--accent-cyan);
+                background: rgba(34, 211, 238, 0.1);
+              "
+            >
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3>Nilai Bisnis</h3>
+            <p>
+              Menciptakan prototipe produk digital yang layak jual (MVP) dengan
+              potensi skalabilitas tinggi.
+            </p>
+          </div>
+        </div>
+        <div class="summary-box">
+          <span class="label">Key Takeaway</span>
+          <p>
+            Membangun jembatan antara psikologi dan teknologi melalui platform
+            yang <em>user-centric</em>.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide4">
+      <h2 class="slide-title">Landasan Teori: MBTI</h2>
+      <div class="content-area">
+        <div class="two-column text-only" style="align-items: center">
+          <div style="display: flex; flex-direction: column; gap: 30px">
+            <div>
+              <h3
+                style="
+                  color: var(--accent-purple);
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                "
+              >
+                <i
+                  class="fa-solid fa-circle-question"
+                  style="font-size: 0.8em"
+                ></i>
+                Apa itu MBTI?
+              </h3>
+              <p style="margin-bottom: 10px">
+                <strong>Myers-Briggs Type Indicator</strong> adalah instrumen
+                psikologis yang dirancang untuk mengidentifikasi tipe
+                kepribadian, kekuatan, dan preferensi seseorang dalam memandang
+                dunia serta mengambil keputusan.
+              </p>
+            </div>
+
+            <div>
+              <h3
+                style="
+                  color: var(--accent-cyan);
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                "
+              >
+                <i class="fa-solid fa-user-pen" style="font-size: 0.8em"></i>
+                Siapa Penciptanya?
+              </h3>
+              <p>
+                Dikembangkan oleh ibu dan anak,
+                <strong>Katharine Cook Briggs</strong> dan
+                <strong>Isabel Briggs Myers</strong>, berdasarkan teori tipologi
+                kepribadian dari psikolog Swiss,
+                <strong>Carl Gustav Jung</strong>.
+              </p>
+            </div>
+
+            <div
+              class="glass-panel"
+              style="
+                padding: 20px;
+                border-left: 4px solid var(--accent-pink);
+                margin-top: 10px;
+              "
+            >
+              <p
+                style="
+                  font-size: 16px;
+                  margin: 0;
+                  font-style: italic;
+                  opacity: 0.9;
+                "
+              >
+                "Tujuannya adalah membuat wawasan teori tipe kepribadian dapat
+                dimengerti dan berguna dalam kehidupan sehari-hari."
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="summary-box">
+          <span class="label">Landasan</span>
+          <p>
+            Framework psikologi global untuk memetakan potensi diri berdasarkan
+            preferensi alami individu.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide5">
+      <h2 class="slide-title">4 Kelompok Kepribadian</h2>
+      <div class="content-area">
+        <div class="tiled-content">
+          <div class="tile" style="border-top-color: var(--group-purple)">
+            <div
+              class="icon"
+              style="
+                color: var(--group-purple);
+                background: rgba(168, 85, 247, 0.1);
+              "
+            >
+              <i class="fa-solid fa-chess"></i>
+            </div>
+            <h3 style="color: var(--group-purple); font-size: 20px">Analis</h3>
+            <p
+              style="
+                font-size: 12px;
+                margin-bottom: 5px;
+                color: var(--text-muted);
+              "
+            >
+              Introvert (I) vs. Extrovert (E)
+            </p>
+
+            <div class="tile-list-container">
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Arsitek</strong> <span class="code">INTJ</span>
+                </div>
+                <p>Pemikir imajinatif dan strategis.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Ahli Logika</strong> <span class="code">INTP</span>
+                </div>
+                <p>Penemu inovatif dan haus ilmu.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Komandan</strong> <span class="code">ENTJ</span>
+                </div>
+                <p>Pemberani dan berdeterminasi tinggi.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Ahli Debat</strong> <span class="code">ENTP</span>
+                </div>
+                <p>Pemikir fleksibel yang intelektual.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tile" style="border-top-color: var(--group-green)">
+            <div
+              class="icon"
+              style="
+                color: var(--group-green);
+                background: rgba(16, 185, 129, 0.1);
+              "
+            >
+              <i class="fa-solid fa-dove"></i>
+            </div>
+            <h3 style="color: var(--group-green); font-size: 20px">Diplomat</h3>
+            <p
+              style="
+                font-size: 12px;
+                margin-bottom: 5px;
+                color: var(--text-muted);
+              "
+            >
+              Sensing (S) vs. Intuition (N)
+            </p>
+
+            <div class="tile-list-container">
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Advokat</strong> <span class="code">INFJ</span>
+                </div>
+                <p>Visioner pendiam yang idealis.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Mediator</strong> <span class="code">INFP</span>
+                </div>
+                <p>Puitis, baik hati, dan altruistik.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Protagonis</strong> <span class="code">ENFJ</span>
+                </div>
+                <p>Optimistis yang inspiratif.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Juru Kampanye</strong> <span class="code">ENFP</span>
+                </div>
+                <p>Antusias, kreatif dan bebas bergaul.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tile" style="border-top-color: var(--group-blue)">
+            <div
+              class="icon"
+              style="
+                color: var(--group-blue);
+                background: rgba(59, 130, 246, 0.1);
+              "
+            >
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 style="color: var(--group-blue); font-size: 20px">Pengawal</h3>
+            <p
+              style="
+                font-size: 12px;
+                margin-bottom: 5px;
+                color: var(--text-muted);
+              "
+            >
+              Thinking (T) vs. Feeling (F)
+            </p>
+
+            <div class="tile-list-container">
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Ahli Logistik</strong> <span class="code">ISTJ</span>
+                </div>
+                <p>Praktis dan mengutamakan fakta.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Pembela</strong> <span class="code">ISFJ</span>
+                </div>
+                <p>Pelindung berdedikasi dan ramah.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Eksekutif</strong> <span class="code">ESTJ</span>
+                </div>
+                <p>Organisator dan pengelola unggul.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Konsul</strong> <span class="code">ESFJ</span>
+                </div>
+                <p>Penuh perhatian dan supel.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tile" style="border-top-color: var(--group-yellow)">
+            <div
+              class="icon"
+              style="
+                color: var(--group-yellow);
+                background: rgba(245, 158, 11, 0.1);
+              "
+            >
+              <i class="fa-solid fa-compass"></i>
+            </div>
+            <h3 style="color: var(--group-yellow); font-size: 20px">
+              Penjelajah
+            </h3>
+            <p
+              style="
+                font-size: 12px;
+                margin-bottom: 5px;
+                color: var(--text-muted);
+              "
+            >
+              Judging (J) vs. Perceiving (P)
+            </p>
+
+            <div class="tile-list-container">
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Virtuoso</strong> <span class="code">ISTP</span>
+                </div>
+                <p>Inovatif, praktis, suka alat.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Petualang</strong> <span class="code">ISFP</span>
+                </div>
+                <p>Fleksibel dan siap menjelajah.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Pengusaha</strong> <span class="code">ESTP</span>
+                </div>
+                <p>Cerdas, energik, menikmati hidup.</p>
+              </div>
+              <div class="tile-list-item">
+                <div class="tile-list-item-header">
+                  <strong>Penghibur</strong> <span class="code">ESFP</span>
+                </div>
+                <p>Spontan, energik, dan antusias.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="summary-box">
+          <span class="label">Klasifikasi</span>
+          <p>
+            Introvert (I) vs. Extrovert (E) &nbsp;|&nbsp; Sensing (S) vs.
+            Intuition (N)<br />
+            Thinking (T) vs. Feeling (F) &nbsp;|&nbsp; Judging (J) vs.
+            Perceiving (P)
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide6">
+      <h2 class="slide-title">Teknologi Pengembangan</h2>
+      <div class="content-area">
+        <div class="single-column-text">
+          <div class="glass-panel" style="padding: 50px">
+            <ul
+              style="
+                font-size: 20px;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 40px;
+              "
+            >
+              <li>
+                <strong style="color: var(--accent-cyan); font-size: 24px"
+                  >HTML5</strong
+                >
+                Struktur semantik dokumen yang SEO-friendly.
+              </li>
+              <li>
+                <strong style="color: var(--accent-blue); font-size: 24px"
+                  >Tailwind CSS</strong
+                >
+                Styling utility-first untuk desain responsif cepat.
+              </li>
+              <li>
+                <strong style="color: var(--accent-purple); font-size: 24px"
+                  >JavaScript (ES6+)</strong
+                >
+                Logika kuis & manipulasi DOM real-time.
+              </li>
+              <li>
+                <strong style="color: var(--accent-pink); font-size: 24px"
+                  >VS Code</strong
+                >
+                Environment pengembangan utama.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="summary-box" style="margin-top: 30px">
+          <span class="label">Teknologi</span>
+          <p>
+            Stack modern yang ringan dan efisien, fokus pada eksekusi di sisi
+            klien (Client-side) untuk kecepatan akses.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide7">
+      <h2 class="slide-title">Konsep UI/UX: Glassmorphism</h2>
+      <div class="content-area">
+        <div class="single-column-text">
+          <div style="text-align: center; margin-bottom: 40px">
+            <p
+              style="font-size: 24px; color: var(--text-main); font-weight: 300"
+            >
+              Mengadopsi estetika "kaca" yang populer pada sistem operasi modern
+              (macOS, Windows 11) untuk kesan futuristik.
+            </p>
+          </div>
+          <div class="tiled-content">
+            <div class="tile" style="border-top-color: var(--accent-cyan)">
+              <div
+                class="icon"
+                style="
+                  color: var(--accent-cyan);
+                  background: rgba(34, 211, 238, 0.1);
+                "
+              >
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <h3>Visual Hierarchy</h3>
+              <p>
+                Layer transparan di atas background animasi "Aurora" menciptakan
+                kedalaman (depth) yang imersif.
+              </p>
+            </div>
+            <div class="tile" style="border-top-color: var(--accent-purple)">
+              <div
+                class="icon"
+                style="
+                  color: var(--accent-purple);
+                  background: rgba(192, 132, 252, 0.1);
+                "
+              >
+                <i class="fa-solid fa-hand-pointer"></i>
+              </div>
+              <h3>User Experience</h3>
+              <p>
+                Transisi halus dan feedback visual instan saat pengguna memilih
+                jawaban, meningkatkan retensi.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="summary-box" style="margin-top: 20px">
+          <span class="label">Desain</span>
+          <p>
+            Estetika bukan sekadar hiasan, tapi strategi untuk meningkatkan
+            kenyamanan dan retensi pengguna.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide8">
+      <h2 class="slide-title">Alur Logika Sistem</h2>
+      <div class="content-area">
+        <div class="timeline-layout">
+          <div class="timeline-item">
+            <div class="content-wrapper">
+              <h3>1. Input Data</h3>
+              <p>
+                User menjawab 44 pertanyaan biner. Setiap jawaban memiliki bobot
+                poin ke salah satu kutub (misal: +1 poin ke 'E').
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="content-wrapper">
+              <h3>2. Processing</h3>
+              <p>
+                Algoritma menjumlahkan skor per dimensi. Komparasi logika
+                dilakukan:
+                <code
+                  style="
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 2px 5px;
+                    border-radius: 4px;
+                  "
+                >
+                  if (Score_E > Score_I) return 'E' </code
+                >.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="content-wrapper">
+              <h3>3. Output Result</h3>
+              <p>
+                Kode 4 huruf terbentuk (ex: "ENFP"). Sistem mengambil data
+                deskripsi & karir dari JSON object yang sesuai.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="summary-box">
+          <span class="label">Alur Kerja</span>
+          <p>
+            Transformasi data input sederhana menjadi output profil yang
+            kompleks melalui logika kondisional bertahap.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide9">
+      <h2 class="slide-title">Implementasi Kode</h2>
+      <div class="content-area">
+        <div class="slide-9-layout">
+          <div style="height: 100%">
+            <h3>Algoritma Penentuan Tipe</h3>
+            <div class="code-editor">
+              <div class="code-header">
+                <div class="window-dots">
+                  <div class="dot red"></div>
+                  <div class="dot yellow"></div>
+                  <div class="dot green"></div>
+                </div>
+                <span class="code-title">calculation.js</span>
+              </div>
+              <div class="code-content">
+                <span class="cmt">// --- CALCULATION LOGIC ---</span>
+                <span class="kwd">calculateResult</span>() {
+                <span class="kwd">let</span> scores <span class="op">=</span> {
+                <span class="prop">E</span>: <span class="num">0</span>,
+                <span class="prop">I</span>: <span class="num">0</span>,
+                <span class="prop">S</span>: <span class="num">0</span>,
+                <span class="prop">N</span>: <span class="num">0</span>... };
+
+                <span class="kwd">this</span>.state.answers.<span class="func"
+                  >forEach</span
+                >((ans, i) <span class="op">=></span> {
+                <span class="kwd">if</span> (questions[i]) {
+                <span class="kwd">if</span> (ans <span class="op">===</span>
+                <span class="str">"A"</span>) scores[questions[i].valA]<span
+                  class="op"
+                  >++</span
+                >; <span class="kwd">else if</span> (ans
+                <span class="op">===</span> <span class="str">"B"</span>)
+                scores[questions[i].valB]<span class="op">++</span>; } });
+
+                <span class="cmt"
+                  >// Tie-breaker logic (Standard MBTI bias...)</span
+                >
+                <span class="kwd">const</span> type <span class="op">=</span> [
+                scores.E <span class="op">>=</span> scores.I ?
+                <span class="str">"E"</span> : <span class="str">"I"</span>,
+                scores.S <span class="op">>=</span> scores.N ?
+                <span class="str">"S"</span> : <span class="str">"N"</span>,
+                scores.T <span class="op">>=</span> scores.F ?
+                <span class="str">"T"</span> : <span class="str">"F"</span>,
+                scores.J <span class="op">>=</span> scores.P ?
+                <span class="str">"J"</span> : <span class="str">"P"</span>,
+                ].<span class="func">join</span>(<span class="str">""</span>);
+
+                <span class="cmt">// Calculate Percentages</span>
+                <span class="kwd">const</span> calcPct
+                <span class="op">=</span> (a, b) <span class="op">=></span> {
+                <span class="kwd">return</span> (a <span class="op">+</span> b)
+                <span class="op">===</span> <span class="num">0</span> ?
+                <span class="num">50</span> : Math.<span class="func"
+                  >round</span
+                >((a <span class="op">/</span> (a <span class="op">+</span> b))
+                <span class="op">*</span> <span class="num">100</span>); }; }
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3>Struktur Modular</h3>
+            <ul
+              class="glass-panel"
+              style="padding: 30px 40px; list-style: none"
+            >
+              <li
+                style="margin-bottom: 25px; display: flex; align-items: center"
+              >
+                <i
+                  class="fa-brands fa-html5"
+                  style="
+                    width: 30px;
+                    font-size: 24px;
+                    color: #f97316;
+                    margin-right: 15px;
+                  "
+                ></i>
+                <div>
+                  <strong style="font-size: 18px">index.html</strong>
+                  <span style="font-size: 13px; color: #94a3b8; display: block"
+                    >Main Interface Canvas</span
+                  >
+                </div>
+              </li>
+              <li
+                style="margin-bottom: 25px; display: flex; align-items: center"
+              >
+                <i
+                  class="fa-brands fa-css3"
+                  style="
+                    width: 30px;
+                    font-size: 24px;
+                    color: #38bdf8;
+                    margin-right: 15px;
+                  "
+                ></i>
+                <div>
+                  <strong style="font-size: 18px">style.css</strong>
+                  <span style="font-size: 13px; color: #94a3b8; display: block"
+                    >Tailwind Utilities + Custom FX</span
+                  >
+                </div>
+              </li>
+              <li style="display: flex; align-items: center">
+                <i
+                  class="fa-brands fa-js"
+                  style="
+                    width: 30px;
+                    font-size: 24px;
+                    color: #eab308;
+                    margin-right: 15px;
+                  "
+                ></i>
+                <div>
+                  <strong style="font-size: 18px">app.js</strong>
+                  <span style="font-size: 13px; color: #94a3b8; display: block"
+                    >Logic Controller & Data</span
+                  >
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="summary-box">
+          <span class="label">Implementasi</span>
+          <p>
+            Kode ditulis dengan prinsip <em>Clean Code</em> dan modularitas
+            untuk memudahkan perawatan (maintenance).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide10">
+      <h2 class="slide-title">Nilai Kewirausahaan</h2>
+      <div class="content-area">
+        <div class="tiled-content">
+          <div class="tile" style="border-top-color: var(--accent-pink)">
+            <div
+              class="icon"
+              style="
+                color: var(--accent-pink);
+                background: rgba(244, 114, 182, 0.1);
+              "
+            >
+              <i class="fa-solid fa-users-viewfinder"></i>
+            </div>
+            <h3>Product-Market Fit</h3>
+            <p>
+              Target pasar jelas: Orang yang bingung akan potensi diri, lulusan
+              SMA/SMK, dan Fresh Graduates.
+            </p>
+          </div>
+          <div class="tile" style="border-top-color: var(--accent-blue)">
+            <div
+              class="icon"
+              style="
+                color: var(--accent-blue);
+                background: rgba(56, 189, 248, 0.1);
+              "
+            >
+              <i class="fa-solid fa-gem"></i>
+            </div>
+            <h3>Unique Value</h3>
+            <p>
+              Kombinasi antara akurasi psikologis dengan pengalaman pengguna
+              (UX) yang menyenangkan dan tidak membosankan.
+            </p>
+          </div>
+          <div class="tile" style="border-top-color: var(--accent-green)">
+            <div
+              class="icon"
+              style="
+                color: var(--accent-green);
+                background: rgba(16, 185, 129, 0.1);
+              "
+            >
+              <i class="fa-solid fa-money-bill-trend-up"></i>
+            </div>
+            <h3>Monetization</h3>
+            <p>
+              Model bisnis Freemium (Hasil dasar gratis, Laporan detail
+              berbayar) atau B2B (Layanan untuk sekolah/kampus).
+            </p>
+          </div>
+        </div>
+        <div class="summary-box">
+          <span class="label">Potensi Bisnis</span>
+          <p>
+            Produk ini bukan sekadar tugas kuliah, melainkan embrio startup
+            EdTech yang skalabel dan berkelanjutan.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide11">
+      <div class="section-title-layout">
+        <h2>Kesimpulan</h2>
+        <div
+          class="glass-panel"
+          style="
+            padding: 60px;
+            max-width: 1000px;
+            margin: 30px auto;
+            text-align: left;
+            position: relative;
+          "
+        >
+          <i
+            class="fa-solid fa-quote-left"
+            style="
+              position: absolute;
+              top: -25px;
+              left: 40px;
+              font-size: 50px;
+              color: var(--accent-cyan);
+              background: var(--primary-bg);
+              padding: 0 10px;
+              border-radius: 10px;
+            "
+          ></i>
+          <p
+            style="
+              font-size: 24px;
+              color: var(--text-main);
+              font-weight: 300;
+              line-height: 1.6;
+            "
+          >
+            <strong>Career Compass</strong> berhasil membuktikan bahwa aplikasi
+            asesmen tidak harus kaku dan membosankan. Dengan memadukan logika
+            pemrograman yang solid dan desain antarmuka modern, kami menciptakan
+            solusi yang relevan bagi generasi digital.
+          </p>
+          <hr style="border-color: rgba(255, 255, 255, 0.1); margin: 30px 0" />
+          <p style="font-size: 18px; color: var(--accent-blue)">
+            <strong>Rencana Selanjutnya:</strong> Integrasi database Firebase
+            untuk menyimpan riwayat user dan fitur komparasi karir dengan data
+            pasar kerja real-time.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-container" id="slide12">
+      <div class="section-title-layout">
+        <div style="position: relative; display: inline-block">
+          <h2
+            style="
+              font-size: clamp(60px, 10vw, 100px);
+              margin-bottom: 20px;
+              background: linear-gradient(
+                to right,
+                var(--accent-cyan),
+                var(--accent-purple),
+                var(--accent-blue)
+              );
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+            "
+          >
+            Terima Kasih
+          </h2>
+        </div>
+        <p
+          class="subtitle"
+          style="
+            font-size: 24px;
+            color: var(--text-main);
+            font-weight: 300;
+            margin-bottom: 40px;
+          "
+        >
+          Atas Perhatian dan Kesempatan yang Diberikan
+        </p>
+
+        <div
+          style="
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 20px;
+          "
+        >
+          <div
+            class="glass-panel"
+            style="
+              padding: 20px 40px;
+              display: flex;
+              align-items: center;
+              gap: 15px;
+              background: rgba(16, 185, 129, 0.1);
+              border-color: rgba(16, 185, 129, 0.3);
+            "
+          >
+            <i
+              class="fa-solid fa-check-circle"
+              style="color: var(--group-green); font-size: 24px"
+            ></i>
+            <span style="font-size: 18px; font-weight: 600; color: #fff"
+              >Presentasi Selesai</span
+            >
+          </div>
+        </div>
+
+        <p style="margin-top: 60px; font-size: 16px; opacity: 0.5">
+          Inovasi Teknologi dan Kewirausahaan • 2026
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
